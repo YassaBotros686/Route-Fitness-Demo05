@@ -8,7 +8,7 @@ using GymSystemDAL.Repositories.Interfaces;
 using Microsoft.EntityFrameworkCore;
 
 namespace GymSystemPL
-{
+{   
     public class Program
     {
         public static void Main(string[] args)
